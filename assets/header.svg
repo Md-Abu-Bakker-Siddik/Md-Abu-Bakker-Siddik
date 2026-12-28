@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380">
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" fill-opacity=".035"/></pattern>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#22d3ee" stroke-opacity=".08"/></pattern>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="c"><rect width="1200" height="380" rx="24"/></clipPath>
+    <style>
+      .t{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+      .m{font-family:Consolas,'Fira Code',monospace}
+      .g1{animation:g1 3s infinite steps(1)}.g2{animation:g2 3s infinite steps(1)}
+      @keyframes g1{0%,92%,100%{transform:none;opacity:0}93%{transform:translate(-6px,2px);opacity:.8}95%{transform:translate(5px,-2px);opacity:.8}}
+      @keyframes g2{0%,92%,100%{transform:none;opacity:0}94%{transform:translate(6px,-1px);opacity:.8}96%{transform:translate(-4px,2px);opacity:.8}}
+      .blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+      .type{animation:ty 4s steps(38) infinite}@keyframes ty{0%{clip-path:inset(0 100% 0 0)}60%,90%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="380" fill="#05060b"/>
+    <rect width="1200" height="380" fill="url(#grid)">
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 60" dur="4s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="1050" cy="60" r="220" fill="#d946ef" fill-opacity=".12"/>
+    <circle cx="150" cy="360" r="240" fill="#22d3ee" fill-opacity=".1"/>
+    <g class="t">
+      <text class="m" x="64" y="88" font-size="16" fill="#22d3ee">[ SYSTEM ONLINE ] <tspan fill="#a3e635">● available for remote work</tspan></text>
+      <g font-size="72" font-weight="900" letter-spacing="-1">
+        <text class="g1" x="62" y="180" fill="#22d3ee">MD ABU BAKKER SIDDIK</text>
+        <text class="g2" x="62" y="180" fill="#d946ef">MD ABU BAKKER SIDDIK</text>
+        <text x="62" y="180" fill="#ffffff" filter="url(#glow)">MD ABU BAKKER SIDDIK</text>
+      </g>
+      <text x="64" y="222" font-size="22" fill="#e879f9" letter-spacing="4">SENIOR FULLSTACK WORDPRESS ENGINEER</text>
+      <g class="m" font-size="20">
+        <text x="64" y="292" fill="#64748b">&gt;</text>
+        <text class="type" x="88" y="292" fill="#a5f3fc">wordpress · woocommerce · ios · android · stripe</text>
+        <rect class="blink" x="64" y="312" width="12" height="3" fill="#22d3ee"/>
+      </g>
+    </g>
+    <rect width="1200" height="380" fill="url(#scan)"/>
+    <rect x="1" y="1" width="1198" height="378" rx="23" fill="none" stroke="#22d3ee" stroke-opacity=".5"/>
+  </g>
+</svg>
