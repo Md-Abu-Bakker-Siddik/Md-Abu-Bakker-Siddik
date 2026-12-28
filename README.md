@@ -1,317 +1,145 @@
-<div align="">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4a0a1e,50:6e0f2c,100:c9a961&height=200&section=header&text=Md%20Abu%20Bakker%20Siddik&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Senior%20Fullstack%20WordPress%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" />
 
-# 👋 Hi, I'm Md Abu Bakker Siddik
+<div align="center">
 
-### 🚀 Senior WordPress Developer • AI-Driven Development • Remote Ready
-
-<p>
-I build high-performance WordPress solutions, premium themes, custom plugins, and modern SaaS experiences while leveraging AI to deliver faster, cleaner, and smarter digital products.
-</p>
-
-<p>
 <a href="https://md-abu-bakker-siddik.github.io">
-<img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=900&color=C9A961&center=true&vCenter=true&width=620&lines=WordPress+themes%2C+plugins+and+Gutenberg+blocks;Native+iOS+and+Android+apps;Stripe+marketplaces+and+WooCommerce+stores;9%2B+years%2C+shipping+for+clients+worldwide" alt="Typing intro" />
 </a>
 
-<a href="https://www.linkedin.com/in/md-abu-bakker-siddik">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
+<br/>
 
-<a href="https://github.com/Md-Abu-Bakker-Siddik">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-</a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=Md-Abu-Bakker-Siddik&style=for-the-badge" />
+<a href="https://md-abu-bakker-siddik.github.io"><img src="https://img.shields.io/badge/Portfolio-6e0f2c?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/md-abu-bakker-siddik"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:mdabubakkers99@gmail.com"><img src="https://img.shields.io/badge/Email-c9a961?style=flat-square&logo=gmail&logoColor=white" /></a>
+<img src="https://komarev.com/ghpvc/?username=Md-Abu-Bakker-Siddik&style=flat-square&color=6e0f2c&label=Profile+views" />
 
 </div>
 
----
+<br/>
 
-## 💫 About Me
+### About
 
-I'm a results-driven **Senior WordPress Developer** with **9+ years of professional experience** building scalable websites and digital products for global clients, agencies, and ThemeForest marketplaces.
+I build WordPress products that hold up in production: premium themes, custom plugins, Gutenberg blocks and WooCommerce stores. Lately also the native iOS and Android apps that sit on top of them.
 
-I specialize in transforming **Figma and PSD designs into pixel-perfect WordPress experiences**, developing custom plugins, reusable systems, and performance-focused architectures.
+Right now I'm a **Senior Fullstack Engineer at [InstaQuirk](https://md-abu-bakker-siddik.github.io)**. I lead client projects, split work across the team and ship plugins and themes. My latest delivery was a Stripe-powered event-vendor marketplace, built end to end, with iOS and Android apps that passed review on the App Store and Google Play.
 
-I also embrace **AI-powered development workflows** using modern AI tools to improve productivity, accelerate development, enhance debugging, and maintain clean, production-ready code.
+Before that, nine years at ThemeMascot and Template Path turning Figma and PSD designs into ThemeForest themes.
 
----
+<br/>
 
-## 🔥 Quick Highlights
+<table>
+<tr>
+<td align="center" width="25%"><h2>9+</h2>years in WordPress</td>
+<td align="center" width="25%"><h2>100+</h2>projects delivered</td>
+<td align="center" width="25%"><h2>100+</h2>ThemeForest themes</td>
+<td align="center" width="25%"><h2>5</h2>plugins on WordPress.org</td>
+</tr>
+</table>
 
-- 💼 **9+ Years of Professional WordPress Experience**
-- 🏢 **Senior WordPress Developer at ThemeMascot**
-- 🚀 **Delivered 140+ Professional Projects**
-- 🎨 **Contributed to 42+ Premium ThemeForest Themes**
-- 🔌 **Published 2 Official WordPress.org Plugins**
-- 🤖 **AI-Assisted Development Workflow**
-- 🌍 **Open to Remote & International Opportunities**
+<br/>
 
----
+### Stack
 
-## 🛠️ Tech Stack
-
-### 🧩 WordPress
-
-![WordPress](https://img.shields.io/badge/WordPress-Expert-21759B?style=for-the-badge&logo=wordpress)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-Advanced-96588A?style=for-the-badge&logo=woocommerce)
-![Elementor](https://img.shields.io/badge/Elementor-Advanced-92003B?style=for-the-badge&logo=elementor)
-![Gutenberg](https://img.shields.io/badge/Gutenberg-Block_Development-21759B?style=for-the-badge)
-![ACF](https://img.shields.io/badge/ACF-Custom_Fields-blue?style=for-the-badge)
-
-`Custom Themes`
-`Plugin Development`
-`Gutenberg`
-`Elementor`
-`WooCommerce`
-`ACF`
-`Custom Widgets`
-`CPT`
-
----
-
-### 🎨 Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript)
-
-`HTML5`
-`CSS3`
-`SCSS`
-`JavaScript`
-`jQuery`
-`React`
-`TypeScript`
-`Responsive Design`
-
----
-
-### ⚙️ Backend & SaaS
-
-`PHP`
-`REST API`
-`Supabase`
-`PostgreSQL`
-`Vercel`
-
----
-
-### 🤖 AI-Powered Workflow
-
-![ChatGPT](https://img.shields.io/badge/ChatGPT-AI_Assistant-10A37F?style=for-the-badge)
-![Claude](https://img.shields.io/badge/Claude-AI_Editor-D97706?style=for-the-badge)
-![Cursor](https://img.shields.io/badge/Cursor-AI_Coding-black?style=for-the-badge)
-![Gemini](https://img.shields.io/badge/Gemini-AI_Workflow-4285F4?style=for-the-badge)
-
-`ChatGPT`
-`Claude`
-`Cursor`
-`Gemini`
-`Prompt Engineering`
-
----
-
-# 📂 Featured Projects
-
-## 🔹 Siddik DevKit WooCommerce
-
-Official WooCommerce enhancement plugin published on WordPress.org.
-
-🔗 https://wordpress.org/plugins/siddik-devkit-woocommerce/
-
-- Officially approved and published on WordPress.org.
-- Extended WooCommerce functionality through practical utility features.
-- Followed WordPress coding standards and review guidelines.
-- Demonstrated expertise in hooks, filters, and real-world plugin architecture.
-
----
-
-## 🔹 Siddik Tone Hints
-
-Real-time writing tone suggestions plugin for WordPress.
-
-🔗 https://wordpress.org/plugins/siddik-tone-hints/
-
-- Official WordPress.org approved plugin.
-- Provides writing tone suggestions inside the WordPress editor.
-- Built using WordPress best practices.
-- Demonstrates editor integration expertise.
-
----
-
-## 🔹 SmartCV AI
-
-AI-powered CV Builder SaaS.
-
-### Links
-
-- GitHub:
-  https://github.com/Md-Abu-Bakker-Siddik/smartcv-ai
-
-- Live Demo:
-  https://smartcv-ai-beige.vercel.app/
-
-### Highlights
-
-- Built with Supabase and PostgreSQL.
-- Dynamic resume generation.
-- Responsive SaaS interface.
-- Modern deployment workflow using Vercel.
-
----
-
-## 🔹 Sweem Block
-
-Reusable Gutenberg Block Plugin.
-
-🔗 https://github.com/Md-Abu-Bakker-Siddik/sweem-block
-
-- React-based Gutenberg development.
-- Reusable block architecture.
-- Modern component workflows.
-
----
-
-## 🔹 Six2eight Elements
-
-Professional WordPress technical assessment.
-
-🔗 https://github.com/Md-Abu-Bakker-Siddik/six2eight-elements
-
-- Figma to WordPress implementation.
-- Gutenberg block creation.
-- Advanced Elementor sections.
-- Fully responsive layouts.
-
----
-
-## 🔹 Vibe UI SaaS
-
-Modern SaaS dashboard prototype.
-
-GitHub:
-https://github.com/Md-Abu-Bakker-Siddik/vibe-ui-saas
-
-Live Demo:
-https://vibe-ui-saas.vercel.app/
-
-- Reusable dashboard interfaces.
-- Component-based architecture.
-- Responsive UI implementation.
-
----
-
-## 🔹 Starter Plugin
-
-Scalable WordPress Boilerplate Plugin.
-
-🔗 https://github.com/Md-Abu-Bakker-Siddik/starter-plugin
-
-- Modular architecture.
-- Hook-based structure.
-- Reusable plugin workflows.
-
----
-
-# 💼 Professional Experience
-
-## Senior WordPress Developer
-### ThemeMascot (Remote)
-
-📅 January 2024 – Present
-
-- Contributed to **42+ Premium ThemeForest Themes**
-- Built scalable WordPress architectures
-- Developed Elementor and Gutenberg solutions
-- Worked with WooCommerce and ACF
-- Improved workflows using AI-assisted tools
-
----
-
-## Senior WordPress Developer
-### TemplatePath (Remote)
-
-📅 June 2016 – December 2023
-
-- Delivered **100+ Professional Projects**
-- Converted Figma and PSD into WordPress
-- Built scalable frontend systems
-- Customized Elementor websites
-- Collaborated with global teams
-
----
-
-# 🌎 Industries Served
-
-`Corporate`
-`Healthcare`
-`SaaS`
-`Logistics`
-`Real Estate`
-`Digital Agencies`
-`Premium Templates`
-`Professional Services`
-
----
-
-# 📫 Let's Connect
-
-<p>
-  <a href="https://md-abu-bakker-siddik.github.io/" target="_blank">
-    🌐 Portfolio
-  </a>
-  &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/md-abu-bakker-siddik/" target="_blank">
-    💼 LinkedIn
-  </a>
-  &nbsp;•&nbsp;
-  <a href="https://github.com/Md-Abu-Bakker-Siddik" target="_blank">
-    💻 GitHub
-  </a>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=wordpress,php,mysql,js,ts,react,nextjs,html,css,sass,tailwind&perline=11" />
+<br/>
+<img src="https://skillicons.dev/icons?i=apple,androidstudio,firebase,supabase,postgres,vercel,git,github,figma,vscode&perline=11" />
 </p>
 
-<p>
-  📧 <strong>Email:</strong> mdabubakkers99@gmail.com
-</p>
+**WordPress:** custom themes · plugin architecture · Gutenberg (React) · Elementor widgets · WooCommerce · ACF · REST API
+**Apps:** iOS & Android · APNs / FCM push · in-app messaging · App Store & Play Store review
+**Payments & SaaS:** Stripe Billing & Identity · OAuth 2.0 · Supabase · PHPUnit
+**Workflow:** Claude, ChatGPT, Cursor and Gemini for faster builds and code review
 
----
+<br/>
 
-# 📈 GitHub Stats
+### Selected work
 
-<p>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Md-Abu-Bakker-Siddik&show_icons=true" />
+**[Owambe Connect](https://owambeconnect.com/)**
+<sub>Marketplace · iOS · Android</sub>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Md-Abu-Bakker-Siddik&layout=compact" />
+UK event-vendor marketplace on Stripe. GBP subscriptions, identity checks, in-app messaging with push, Exclusive Offers, event pages with RSVP and gift registry, and Near me search. Both apps approved on the App Store and Google Play.
 
-</p>
+</td>
+<td width="50%" valign="top">
 
----
+**[Puratek Peptides](https://puratekpeptides.com/)**
+<sub>WooCommerce · 13,000+ orders</sub>
 
-# 🚀 Open To
+Backend overhaul for a high-volume US store. A custom shipping-protection plugin replaced a paid SaaS, order tracking runs without LLM costs, and a cart-recovery fix restored lost revenue.
 
-✅ Remote Full-Time Roles
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-✅ International Agencies
+**[Catalyst PR](https://catalyst-pr.com/)**
+<sub>Job board · Bullhorn ATS</sub>
 
-✅ Freelance Projects
+Recruitment site with Bullhorn integration over REST and OAuth 2.0, automatic job sync and a full application flow.
 
-✅ Long-Term Collaboration
+</td>
+<td width="50%" valign="top">
 
----
+**[CompoundWiki](https://compoundwiki.com/)**
+<sub>Research platform</sub>
 
-## ⭐ Fun Fact
+A database of 80+ compounds with evidence grading, a research assistant and a dosage calculator.
 
-> I combine traditional WordPress expertise with AI-powered development workflows to build faster, cleaner, and smarter digital solutions.
+</td>
+</tr>
+</table>
 
-> I enjoy leveraging ChatGPT, Claude, Cursor, and Gemini to enhance productivity while maintaining clean, scalable, and production-ready code.
+<sub>Also: <a href="https://thirtydayhomes.com/">ThirtyDay Homes</a> · <a href="https://rejuvenatepeptides.com/">Rejuvenate Peptides</a> · <a href="https://herglowlabs.com/">HerGlow Labs</a> · <a href="https://greenlabsau.com/">GreenLabs AU</a> · <a href="https://neurogenresearch.com/">Neurogen Research</a></sub>
 
----
+<br/>
 
-### Thanks for visiting my profile! 😊
+### On WordPress.org
 
-**Let's build something amazing together.**
+| Plugin | |
+|---|---|
+| [**Chatzio**](https://wordpress.org/plugins/chatzio/) | AI chat widget with lead capture and WooCommerce product search. The Pro add-on adds semantic search and its own license server. |
+| [**Siddik DevKit for WooCommerce**](https://wordpress.org/plugins/siddik-devkit-woocommerce/) | Quick view, side cart, Elementor widgets and Gutenberg blocks for stores. |
+| [**Siddik Layout Widgets for Elementor**](https://wordpress.org/plugins/siddik-layout-widgets-elementor/) | 25+ widgets plus section, column and container controls. |
+| [**Siddik Chat Widget**](https://wordpress.org/plugins/siddik-chat-widget/) | FAQ replies and hand-off to WhatsApp, Messenger and Telegram. |
+| [**Siddik Tone Hints**](https://wordpress.org/plugins/siddik-tone-hints/) | Tone hints while you write in the editor. |
+
+<br/>
+
+### Side projects
+
+[**SmartCV AI**](https://github.com/Md-Abu-Bakker-Siddik/smartcv-ai): resume builder with ATS scoring and PDF export, on Next.js and Supabase · [demo](https://smartcv-ai-beige.vercel.app/)
+[**Vibe UI SaaS**](https://github.com/Md-Abu-Bakker-Siddik/vibe-ui-saas): describe a screen in plain English, get Tailwind React code with a live preview · [demo](https://vibe-ui-saas.vercel.app/)
+[**Sweem Block**](https://github.com/Md-Abu-Bakker-Siddik/sweem-block) · [**Six2eight Elements**](https://github.com/Md-Abu-Bakker-Siddik/six2eight-elements) · [**Starter Plugin**](https://github.com/Md-Abu-Bakker-Siddik/starter-plugin) · [**WP Team**](https://github.com/Md-Abu-Bakker-Siddik/wp-team)
+
+<br/>
+
+### Experience
+
+| | Role | When |
+|---|---|---|
+| **InstaQuirk** | Senior Fullstack Engineer | Jul 2026 – now |
+| **ThemeMascot** | Sr. Web Developer | Jan 2024 – Jul 2026 |
+| **Template Path** | HTML Developer → Senior WordPress Developer | 2016 – 2023 |
+
+<br/>
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Md-Abu-Bakker-Siddik&show_icons=true&hide_border=true&bg_color=1a0a10&title_color=c9a961&icon_color=c9a961&text_color=f3e9e4" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Md-Abu-Bakker-Siddik&layout=compact&hide_border=true&bg_color=1a0a10&title_color=c9a961&text_color=f3e9e4" />
+
+<br/><br/>
+
+**Open to remote roles, agency work and long-term contracts.**
+Based in Khulna, Bangladesh. Happy to work US Eastern hours.
+
+<a href="mailto:mdabubakkers99@gmail.com"><b>mdabubakkers99@gmail.com</b></a>
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:c9a961,50:6e0f2c,100:4a0a1e&height=110&section=footer" />
