@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840" role="img" aria-label="About me and what I'm doing right now">
+  <defs>
+    <radialGradient id="ga"><stop offset="0" stop-color="#d946ef" stop-opacity=".5"/><stop offset="1" stop-color="#d946ef" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gb"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#d946ef"/><stop offset="1" stop-color="#a3e635"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="10s" repeatCount="indefinite"/>
+    </linearGradient>
+    <clipPath id="c1"><rect width="592" height="516" rx="26"/></clipPath>
+    <clipPath id="c2"><rect width="592" height="300" rx="26"/></clipPath>
+    <style>
+      .t{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}
+      .k{font-family:Consolas,'Fira Code',monospace;font-size:17px;font-weight:700;letter-spacing:2px;fill:#22d3ee}
+      .h{font-size:31px;font-weight:800;fill:#fff}
+      .p{font-size:22px;fill:#cbd5e1}.b{font-weight:700;fill:#fff}
+      .li{font-size:23px;fill:#e2e8f0}
+      .dot{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      .d2{animation-delay:.5s}.d3{animation-delay:1s}.d4{animation-delay:1.5s}
+      @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(1.5)}}
+    </style>
+  <pattern id="scanln" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" fill-opacity=".03"/></pattern></defs>
+  <g class="t">
+    <g transform="translate(4 4)">
+      <g clip-path="url(#c1)"><rect width="592" height="516" fill="#0a0f1a"/><circle cx="0" cy="0" r="340" fill="url(#ga)"/></g>
+      <rect x=".5" y=".5" width="591" height="515" rx="26" fill="none" stroke="#fff" stroke-opacity=".12"/>
+      <text class="k" x="36" y="56">ABOUT ME</text>
+      <text class="h" x="36" y="102">WordPress that holds up</text>
+      <text class="h" x="36" y="142">in production</text>
+      <text class="p" x="36" y="192">Premium themes, custom plugins,</text>
+      <text class="p" x="36" y="224">Gutenberg blocks, WooCommerce stores,</text>
+      <text class="p" x="36" y="256">and the iOS and Android apps on top.</text>
+      <text class="p" x="36" y="306"><tspan class="b">Senior Fullstack Engineer at InstaQuirk.</tspan></text>
+      <text class="p" x="36" y="338">I run client projects from first call</text>
+      <text class="p" x="36" y="370">to launch. Latest: a Stripe marketplace</text>
+      <text class="p" x="36" y="402">with apps approved on both stores.</text>
+      <text class="p" x="36" y="452">Before that, nine years at</text>
+      <text class="p" x="36" y="484"><tspan class="b">ThemeMascot</tspan> and <tspan class="b">Template Path</tspan>.</text>
+    </g>
+    <g transform="translate(4 534)">
+      <g clip-path="url(#c2)"><rect width="592" height="300" fill="#0a0f1a"/><circle cx="592" cy="300" r="300" fill="url(#gb)"/></g>
+      <rect x="1" y="1" width="590" height="298" rx="25" fill="none" stroke="url(#edge)" stroke-width="2"/>
+      <text class="k" x="36" y="56">RIGHT NOW</text>
+      <g transform="translate(36 108)">
+        <circle class="dot" cx="9" cy="-8" r="8" fill="#22c55e"/><text class="li" x="34" y="0">Leading client builds at InstaQuirk</text>
+        <circle class="dot d2" cx="9" cy="47" r="8" fill="#22d3ee"/><text class="li" x="34" y="55">Two apps approved, launching soon</text>
+        <circle class="dot d3" cx="9" cy="102" r="8" fill="#f472b6"/><text class="li" x="34" y="110">5 plugins live on WordPress.org</text>
+        <circle class="dot d4" cx="9" cy="157" r="8" fill="#a3e635"/><text class="li" x="34" y="165">Open to remote roles &amp; contracts</text>
+      </g>
+    </g>
+  </g>
+</svg>

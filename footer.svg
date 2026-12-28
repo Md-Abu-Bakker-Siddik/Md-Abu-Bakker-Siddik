@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Open to remote roles. mdabubakkers99@gmail.com">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#22d3ee" stroke-opacity=".07"/></pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" fill-opacity=".03"/></pattern>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#d946ef"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <clipPath id="c"><rect width="1200" height="230" rx="24"/></clipPath>
+    <style>.t{font-family:'Segoe UI',Inter,Helvetica,Arial,sans-serif}.m{font-family:Consolas,'Fira Code',monospace}.blink{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="230" fill="#05060b"/>
+    <rect width="1200" height="230" fill="url(#grid)"/>
+    <circle cx="1100" cy="40" r="180" fill="#d946ef" fill-opacity=".1"/><circle cx="100" cy="220" r="180" fill="#22d3ee" fill-opacity=".09"/>
+    <g text-anchor="middle">
+      <text class="m" x="600" y="62" font-size="16" fill="#22d3ee">$ ./contact --open-to remote,agency,long-term</text>
+      <text class="t" x="600" y="118" font-size="36" font-weight="900" fill="#fff" filter="url(#glow)">LET'S BUILD SOMETHING THAT SHIPS</text>
+      <text class="m" x="600" y="162" font-size="22" fill="#a5f3fc">mdabubakkers99@gmail.com<tspan class="blink" fill="#22d3ee">_</tspan></text>
+      <text class="t" x="600" y="196" font-size="15" fill="#94a3b8">Khulna, Bangladesh · US Eastern hours OK</text>
+    </g>
+    <rect x="0" y="226" width="1200" height="4" fill="url(#bar)"/>
+    <rect width="1200" height="230" fill="url(#scan)"/>
+    <rect x="1" y="1" width="1198" height="228" rx="23" fill="none" stroke="#22d3ee" stroke-opacity=".45"/>
+  </g>
+</svg>
