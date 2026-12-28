@@ -15,7 +15,6 @@
   <g class="t" transform="translate(4 4)">
     <rect width="592" height="552" rx="26" fill="#0a0f1a"/>
     <rect x=".5" y=".5" width="591" height="551" rx="26" fill="none" stroke="#fff" stroke-opacity=".12"/>
-    <text class="k" x="36" y="56">PATH SO FAR</text>
     <rect x="58" y="110" width="4" height="380" rx="2" fill="url(#line)"/>
     <rect x="58" y="90" width="4" height="90" fill="url(#spark)"><animate attributeName="y" values="90;420" dur="3.5s" repeatCount="indefinite"/></rect>
     <g transform="translate(60 120)">
