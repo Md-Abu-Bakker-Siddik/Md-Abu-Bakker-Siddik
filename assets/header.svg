@@ -31,8 +31,9 @@
       <text x="64" y="222" font-size="22" fill="#e879f9" letter-spacing="4">SENIOR FULLSTACK WORDPRESS ENGINEER</text>
       <g class="m" font-size="20">
         <text x="64" y="292" fill="#64748b">&gt;</text>
-        <text class="type" x="88" y="292" fill="#a5f3fc">wordpress · woocommerce · ios · android · stripe</text>
-        <rect class="blink" x="64" y="312" width="12" height="3" fill="#22d3ee"/>
+        <clipPath id="tc"><rect x="86" y="268" height="34" width="0"><animate attributeName="width" values="0;580;580;0" keyTimes="0;.55;.92;1" dur="6s" repeatCount="indefinite"/></rect></clipPath>
+        <text clip-path="url(#tc)" x="88" y="292" fill="#a5f3fc">wordpress · woocommerce · ios · android · stripe</text>
+        <rect x="88" y="276" width="12" height="20" fill="#22d3ee"><animate attributeName="x" values="88;668;668;88" keyTimes="0;.55;.92;1" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
       </g>
     </g>
     <rect width="1200" height="380" fill="url(#scan)"/>

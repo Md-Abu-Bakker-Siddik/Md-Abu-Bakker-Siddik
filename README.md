@@ -15,9 +15,9 @@
 
 <picture><source media="(max-width: 700px)" srcset="./assets/about-m.svg" /><img width="100%" src="./assets/about.svg" alt="About me: Senior Fullstack Engineer at InstaQuirk building WordPress products and iOS and Android apps" /></picture>
 
-<img width="100%" src="./assets/divider.svg" />
+<br/>
 
-<h3 align="center"><code>&gt; selected_work</code></h3>
+<p align="center"><img width="560" src="./assets/title-work.svg" alt="Selected work" /></p>
 
 <a href="https://owambeconnect.com/"><picture><source media="(max-width: 700px)" srcset="./assets/projects-m.svg" /><img width="100%" src="./assets/projects.svg" alt="Owambe Connect, Puratek Peptides, Catalyst PR, CompoundWiki" /></picture></a>
 
@@ -32,9 +32,9 @@
 <a href="https://greenlabsau.com/">GreenLabs AU</a>
 </sub></p>
 
-<img width="100%" src="./assets/divider.svg" />
+<br/>
 
-<h3 align="center"><code>&gt; toolbox</code></h3>
+<p align="center"><img width="560" src="./assets/title-toolbox.svg" alt="Toolbox" /></p>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=wordpress,php,mysql,js,ts,react,nextjs&theme=dark" /><br/>
@@ -52,9 +52,9 @@
 <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square" />
 </p>
 
-<img width="100%" src="./assets/divider.svg" />
+<br/>
 
-<h3 align="center"><code>&gt; wordpress.org</code></h3>
+<p align="center"><img width="560" src="./assets/title-plugins.svg" alt="On WordPress.org" /></p>
 
 <p align="center">
 <a href="https://wordpress.org/plugins/chatzio/"><img src="https://img.shields.io/badge/Chatzio-AI_chat_widget-0a0f1a?style=for-the-badge&logo=wordpress&logoColor=22d3ee&labelColor=05060b" /></a>
@@ -65,7 +65,7 @@
 <a href="https://wordpress.org/plugins/siddik-tone-hints/"><img src="https://img.shields.io/badge/Tone_Hints-Editor-0a0f1a?style=for-the-badge&logo=wordpress&logoColor=22d3ee&labelColor=05060b" /></a>
 </p>
 
-<img width="100%" src="./assets/divider.svg" />
+<br/>
 
 <picture><source media="(max-width: 700px)" srcset="./assets/timeline-m.svg" /><img width="100%" src="./assets/timeline.svg" alt="Career: InstaQuirk 2026 to now, ThemeMascot 2024 to 2026, Template Path 2016 to 2023" /></picture>
 

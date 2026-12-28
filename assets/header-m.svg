@@ -29,10 +29,12 @@
       </g>
       <text x="40" y="320" font-size="21" fill="#e879f9" letter-spacing="3">SENIOR FULLSTACK</text>
       <text x="40" y="350" font-size="21" fill="#e879f9" letter-spacing="3">WORDPRESS ENGINEER</text>
+      <clipPath id="t1"><rect x="62" y="398" height="32" width="0"><animate attributeName="width" values="0;0;300;300;0" keyTimes="0;.02;.3;.92;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
+      <clipPath id="t2"><rect x="62" y="430" height="32" width="0"><animate attributeName="width" values="0;0;300;300;0" keyTimes="0;.32;.6;.92;1" dur="7s" repeatCount="indefinite"/></rect></clipPath>
       <g class="m" font-size="21" fill="#a5f3fc">
-        <text x="40" y="420"><tspan fill="#64748b">&gt;</tspan> wordpress · woocommerce</text>
-        <text x="40" y="452"><tspan fill="#64748b">&gt;</tspan> ios · android · stripe</text>
-        <rect class="blink" x="40" y="470" width="14" height="4" fill="#22d3ee"/>
+        <text x="40" y="420" fill="#64748b">&gt;</text><text x="64" y="420" clip-path="url(#t1)">wordpress · woocommerce</text>
+        <text x="40" y="452" fill="#64748b">&gt;</text><text x="64" y="452" clip-path="url(#t2)">ios · android · stripe</text>
+        <rect x="64" y="436" width="12" height="20" fill="#22d3ee"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/><animate attributeName="x" values="64;64;340;340;64" keyTimes="0;.32;.6;.92;1" dur="7s" repeatCount="indefinite"/></rect>
       </g>
     </g>
     <rect width="600" height="520" fill="url(#scan)"/>
